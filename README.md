@@ -44,6 +44,8 @@ View your local preview at `http://localhost:3000`.
 
 Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app) to propagate changes from your repo to your deployment. Changes are deployed to production automatically after pushing to the default branch.
 
+If a change in the `openapi` service needs the Mintlify site to resync, update the marker at the bottom of this file even when the docs content itself did not otherwise change.
+
 ## Need help?
 
 ### Troubleshooting
@@ -53,3 +55,5 @@ Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/sett
 
 ### Resources
 - [Mintlify documentation](https://mintlify.com/docs)
+
+<!-- Trigger docs resync for OpenAPI changes: 2026-03-24T17:00:00+01:00 -->
